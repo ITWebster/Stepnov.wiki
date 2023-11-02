@@ -1,3 +1,3 @@
-Stepnov's Current Capabilities arre:
+Stepnov's Current Capabilities are:
 
 [[Roll Dice]]
